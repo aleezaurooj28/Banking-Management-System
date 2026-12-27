@@ -1,0 +1,17 @@
+[
+    {
+        "account_type": "SavingsAccount",
+        "account_number": "SAV-101",
+        "account_holder": "Ali RAza",
+        "balance": 5000.0,
+        "transactions": [
+            {
+                "timestamp": "2026-12-27 22:59:20",
+                "type": "Account Opened",
+                "amount": 5000.0,
+                "balance_after": 5000.0,
+                "note": "Initial deposit"
+            }
+        ]
+    }
+]
